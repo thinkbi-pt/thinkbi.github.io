@@ -1,67 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <url>
-    <loc>https://thinkbi.pt/</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.00</priority>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://thinkbi.pt/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thinkbi.pt/index-en.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://thinkbi.pt/" />
-  </url>
-
-  <url>
-    <loc>https://thinkbi.pt/index-en.html</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://thinkbi.pt/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thinkbi.pt/index-en.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://thinkbi.pt/" />
-  </url>
-
-  <url>
-    <loc>https://thinkbi.pt/diagnostico.html</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://thinkbi.pt/diagnostico.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thinkbi.pt/diagnostic.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://thinkbi.pt/diagnostico.html" />
-  </url>
-
-  <url>
-    <loc>https://thinkbi.pt/diagnostic.html</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://thinkbi.pt/diagnostico.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://thinkbi.pt/diagnostic.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://thinkbi.pt/diagnostico.html" />
-  </url>
-
-  <url>
-    <loc>https://thinkbi.pt/business-intelligence-portugal.html</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.75</priority>
-  </url>
-
-  <url>
-    <loc>https://thinkbi.pt/consultoria-power-bi.html</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
-
-  <url>
-    <loc>https://thinkbi.pt/ia-business-intelligence.html</loc>
-    <lastmod>2026-05-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.80</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.thinkbi.pt/</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="pt" href="https://www.thinkbi.pt/" /><xhtml:link rel="alternate" hreflang="en" href="https://www.thinkbi.pt/index-en.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://www.thinkbi.pt/" /></url>
+  <url><loc>https://www.thinkbi.pt/index-en.html</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="pt" href="https://www.thinkbi.pt/" /><xhtml:link rel="alternate" hreflang="en" href="https://www.thinkbi.pt/index-en.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://www.thinkbi.pt/" /></url>
+  <url><loc>https://www.thinkbi.pt/diagnostico.html</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="pt" href="https://www.thinkbi.pt/diagnostico.html" /><xhtml:link rel="alternate" hreflang="en" href="https://www.thinkbi.pt/diagnostic.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://www.thinkbi.pt/diagnostico.html" /></url>
+  <url><loc>https://www.thinkbi.pt/diagnostic.html</loc><lastmod>2026-12-01</lastmod><xhtml:link rel="alternate" hreflang="pt" href="https://www.thinkbi.pt/diagnostico.html" /><xhtml:link rel="alternate" hreflang="en" href="https://www.thinkbi.pt/diagnostic.html" /><xhtml:link rel="alternate" hreflang="x-default" href="https://www.thinkbi.pt/diagnostico.html" /></url>
+  <url><loc>https://www.thinkbi.pt/business-intelligence-portugal.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.thinkbi.pt/consultoria-power-bi.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.thinkbi.pt/ia-business-intelligence.html</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

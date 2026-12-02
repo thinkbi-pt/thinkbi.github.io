@@ -1,216 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt">
+<!doctype html>
+<html lang="pt-PT" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A aplicação ThinkBI | Business Intelligence para a gestão</title>
+<meta name="description" content="Uma aplicação própria para analisar o negócio: indicadores, objetivos, stock, chat de IA e exportações. Conheça a ThinkBI.">
+<meta name="theme-color" content="#0b1c34">
+<link rel="canonical" href="https://www.thinkbi.pt/business-intelligence-portugal.html">
 
-  <title>Business Intelligence em Portugal | ThinkBI</title>
-  <meta name="description" content="Soluções de Business Intelligence em Portugal para empresas que querem transformar dados empresariais em indicadores claros, dashboards e decisões." />
-  <meta name="keywords" content="business intelligence portugal, BI para empresas, soluções business intelligence, dashboards gestão, análise dados empresas" />
-  <link rel="canonical" href="https://thinkbi.pt/business-intelligence-portugal.html">
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WX3JMPTLQ4"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-WX3JMPTLQ4');
-  </script>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
-
-  <style>
-:root{
-  --navy:#061B3A; --blue:#1F6FE5; --blue-2:#1FA3FF; --orange:#F3A823;
-  --text:#071833; --muted:#526174; --soft:#F5F8FD; --soft-2:#EAF2FF;
-  --border:#DDE8F7; --card:#FFFFFF; --shadow:0 18px 50px rgba(6,27,58,.10);
-  --shadow-soft:0 10px 28px rgba(6,27,58,.08); --radius:22px; --max:1180px;
-}
-*{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;}
-body{
-  font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
-  color:var(--text);
-  background:radial-gradient(900px 420px at 88% 10%, rgba(31,111,229,.13), transparent 65%),
-             radial-gradient(700px 350px at 8% 18%, rgba(31,163,255,.10), transparent 60%),
-             linear-gradient(180deg,#ffffff 0%,#f6f9fe 48%,#ffffff 100%);
-  overflow-x:hidden;
-}
-a{text-decoration:none;color:inherit;}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 22px;}
-.topbar{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(221,232,247,.75);}
-.topbar-inner{max-width:var(--max);margin:0 auto;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:26px;}
-.brand{display:flex;align-items:center;gap:12px;min-width:190px;}
-.brand-logo{height:58px;width:auto;display:block;filter:drop-shadow(0 8px 20px rgba(6,27,58,.10));}
-.nav{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap;}
-.nav a{padding:10px 12px;color:#1a2d49;font-weight:700;font-size:.94rem;border-radius:12px;transition:.16s ease;}
-.nav a:hover{background:var(--soft-2);color:var(--blue);}
-.nav a.nav-cta{margin-left:4px;background:linear-gradient(135deg,var(--navy),#083b7c);color:#fff;padding:12px 16px;box-shadow:0 12px 28px rgba(6,27,58,.18);}
-.hero{padding:78px 0 54px;}
-.hero-grid{display:grid;grid-template-columns:1fr .75fr;gap:44px;align-items:center;}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--border);color:var(--blue);padding:8px 13px;border-radius:999px;font-weight:900;font-size:.92rem;box-shadow:var(--shadow-soft);margin-bottom:20px;}
-h1{font-family:'Montserrat','Inter',Arial,sans-serif;font-size:clamp(2.35rem,5vw,4.25rem);line-height:1.04;letter-spacing:-.06em;color:var(--navy);margin-bottom:22px;}
-h1 span{color:var(--blue);}
-.hero p{color:var(--muted);max-width:740px;font-size:1.1rem;line-height:1.75;}
-.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:14px;padding:15px 20px;font-weight:900;transition:.18s ease;border:1px solid transparent;}
-.btn-primary{background:linear-gradient(135deg,var(--navy),#093f83);color:#fff;box-shadow:0 15px 34px rgba(6,27,58,.18);}
-.btn-secondary{background:#fff;color:var(--navy);border-color:#bcd1ee;box-shadow:var(--shadow-soft);}
-.btn:hover{transform:translateY(-2px);}
-.hero-card{background:linear-gradient(145deg,#ffffff,#f1f7ff);border:1px solid var(--border);border-radius:32px;padding:30px;box-shadow:var(--shadow);}
-.hero-card h2{font-family:'Montserrat','Inter',Arial,sans-serif;color:var(--navy);letter-spacing:-.04em;font-size:1.75rem;margin-bottom:16px;}
-.check-list{list-style:none;display:grid;gap:13px;margin-top:18px;}
-.check-list li{display:flex;gap:11px;color:var(--muted);line-height:1.55;font-weight:600;}
-.check{width:24px;height:24px;border-radius:999px;background:rgba(31,111,229,.10);color:var(--blue);display:grid;place-items:center;flex:0 0 auto;font-weight:900;}
-section{padding:62px 0;}
-.light-section{background:linear-gradient(180deg,#f7fbff,#ffffff);border-top:1px solid #eaf1fb;border-bottom:1px solid #eaf1fb;}
-.section-head{text-align:center;max-width:860px;margin:0 auto 32px;}
-.section-kicker{color:var(--blue);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:900;margin-bottom:10px;}
-h2{font-family:'Montserrat','Inter',Arial,sans-serif;font-size:clamp(1.8rem,3vw,2.65rem);letter-spacing:-.045em;line-height:1.12;color:var(--navy);margin-bottom:13px;}
-.lead{color:var(--muted);line-height:1.7;font-size:1.03rem;}
-.cards{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;}
-.card{grid-column:span 4;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-soft);transition:.18s ease;}
-.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
-.card-icon{width:52px;height:52px;border-radius:17px;display:grid;place-items:center;background:linear-gradient(135deg,#eef6ff,#ffffff);border:1px solid var(--border);font-size:1.65rem;margin-bottom:16px;}
-.card h3{color:var(--navy);font-size:1.12rem;margin-bottom:10px;}
-.card p{color:var(--muted);line-height:1.65;font-size:.96rem;}
-.cta-box{background:linear-gradient(135deg,var(--navy),#063B7E);border-radius:30px;padding:44px 26px;text-align:center;color:#fff;box-shadow:var(--shadow);}
-.cta-box h2{color:#fff;}
-.cta-box .lead{color:rgba(255,255,255,.78);}
-.cta-box .btn-secondary{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.22);}
-.mail{margin-top:18px;color:rgba(255,255,255,.85);font-weight:800;}
-.mail a{color:var(--orange);}
-.footer{margin-top:18px;color:rgba(255,255,255,.58);font-size:.9rem;}
-.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:9998;width:58px;height:58px;border-radius:999px;display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 16px 40px rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.8);transition:.18s ease;font-size:1.55rem;}
-.whatsapp-float:hover{transform:translateY(-3px) scale(1.03);}
-@media (max-width:980px){.topbar-inner{flex-direction:column;}.nav{justify-content:center;}.hero-grid{grid-template-columns:1fr;}.card{grid-column:span 6;}}
-@media (max-width:640px){.wrap{padding:0 16px;}.topbar-inner{padding:14px 16px;}.brand-logo{height:48px;}.hero{padding:46px 0 34px;}.hero-actions{flex-direction:column;}.btn{width:100%;}.hero-card{padding:22px;}.card{grid-column:span 12;}section{padding:46px 0;}.whatsapp-float{right:16px;bottom:16px;width:54px;height:54px;}}
-</style>
-</head>
-
-<body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="index.html" aria-label="ThinkBI">
-        <img src="Logo - Clean  v1.png" alt="ThinkBI" class="brand-logo">
-      </a>
-
-      <nav class="nav" aria-label="Navegação principal">
-        <a href="index.html">Início</a>
-        <a href="#solucao">Solução</a>
-        <a href="#beneficios">Benefícios</a>
-        <a href="diagnostico.html" class="nav-cta">Diagnóstico Gratuito</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <div class="eyebrow">Business Intelligence · Portugal</div>
-          <h1>Soluções de <span>Business Intelligence</span> para empresas em crescimento.</h1>
-          <p>A ThinkBI cria soluções de Business Intelligence que ligam dados, processos e indicadores para apoiar decisões mais rápidas, consistentes e baseadas em informação real.</p>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="diagnostico.html">Agendar Diagnóstico Gratuito</a>
-            <a class="btn btn-secondary" href="https://wa.me/351965562200?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20Diagn%C3%B3stico%20BI%20Gratuito." target="_blank" rel="noopener">💬 Falar no WhatsApp</a>
-          </div>
-        </div>
-
-        <aside class="hero-card">
-          <h2>O que a ThinkBI ajuda a resolver?</h2>
-          <ul class="check-list">
-            <li><span class="check">✓</span> Dados espalhados por ERP, Excel, CRM, WMS ou bases SQL.</li>
-<li><span class="check">✓</span> Falta de indicadores consistentes para gestão, vendas, operação ou direção.</li>
-<li><span class="check">✓</span> Relatórios manuais, demorados e difíceis de validar.</li>
-<li><span class="check">✓</span> Necessidade de preparar dados para análise avançada e Inteligência Artificial.</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    
-    <section id="solucao" class="light-section">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="section-kicker">Business Intelligence</div>
-          <h2>Da origem dos dados à decisão de gestão.</h2>
-          <p class="lead">A ThinkBI trabalha a cadeia completa: fontes de dados, integração, modelação, indicadores e dashboards.</p>
-        </div>
-        <div class="cards">
-          <article class="card">
-              <div class="card-icon">🏢</div>
-              <h3>Integração ERP</h3>
-              <p>Análise e integração de dados provenientes de sistemas como PHC, SAGE X3, Primavera, SAP, Business Central e outros.</p>
-            </article>
-<article class="card">
-              <div class="card-icon">📐</div>
-              <h3>KPIs e métricas</h3>
-              <p>Definição de indicadores alinhados com objetivos de negócio e realidade operacional.</p>
-            </article>
-<article class="card">
-              <div class="card-icon">📊</div>
-              <h3>Dashboards de gestão</h3>
-              <p>Visualização clara para administração, comercial, financeiro, stocks, produção e operação.</p>
-            </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="beneficios" class="">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="section-kicker">Benefícios</div>
-          <h2>Business Intelligence aplicado à realidade da empresa.</h2>
-          <p class="lead">A solução deve ser prática, utilizável e ajustada ao contexto da organização.</p>
-        </div>
-        <div class="cards">
-          <article class="card">
-              <div class="card-icon">🎯</div>
-              <h3>Foco na decisão</h3>
-              <p>Indicadores claros para perceber o que está a acontecer e onde agir.</p>
-            </article>
-<article class="card">
-              <div class="card-icon">🔄</div>
-              <h3>Processos automatizados</h3>
-              <p>Menos tempo em tarefas manuais e mais tempo em análise.</p>
-            </article>
-<article class="card">
-              <div class="card-icon">🧠</div>
-              <h3>Base para IA</h3>
-              <p>Dados estruturados e governados para futura aplicação de Inteligência Artificial.</p>
-            </article>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="contacto">
-      <div class="wrap">
-        <div class="cta-box">
-          <div class="section-kicker" style="color:var(--orange)">Diagnóstico BI Gratuito</div>
-          <h2>Vamos perceber onde os seus dados podem gerar mais valor?</h2>
-          <p class="lead">
-            Uma conversa inicial para avaliar a realidade atual da empresa e identificar oportunidades
-            em Power BI, SQL, ETL, ERP e IA.
-          </p>
-
-          <div class="hero-actions" style="justify-content:center;">
-            <a class="btn btn-primary" style="background:linear-gradient(135deg,var(--orange),#f59e0b);color:#061B3A;" href="diagnostico.html">Agendar Diagnóstico Gratuito</a>
-            <a class="btn btn-secondary" href="https://wa.me/351965562200?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20Diagn%C3%B3stico%20BI%20Gratuito." target="_blank" rel="noopener">💬 Falar no WhatsApp</a>
-            <a class="btn btn-secondary" href="mailto:geral@thinkbi.pt">✉️ Enviar email</a>
-          </div>
-
-          <div class="mail">✉️ <a href="mailto:geral@thinkbi.pt">geral@thinkbi.pt</a></div>
-          <div class="footer">© ThinkBI — Consultoria BI, Power BI, SQL & IA</div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <a class="whatsapp-float" href="https://wa.me/351965562200?text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20um%20Diagn%C3%B3stico%20BI%20Gratuito." target="_blank" rel="noopener" aria-label="Falar com a ThinkBI por WhatsApp" title="Falar por WhatsApp">💬</a>
-</body>
-</html>
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_PT"><meta property="og:site_name" content="ThinkBI"><meta property="og:title" content="A aplicação ThinkBI | Business Intelligence para a gestão"><meta property="og:description" content="Uma aplicação própria para analisar o negócio: indicadores, objetivos, stock, chat de IA e exportações. Conheça a ThinkBI."><meta property="og:url" content="https://www.thinkbi.pt/business-intelligence-portugal.html"><meta property="og:image" content="https://www.thinkbi.pt/Banner%20Linkedin%20direita.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/site.css"><script src="assets/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"ThinkBI","url":"https://www.thinkbi.pt/","logo":"https://www.thinkbi.pt/Logo%20-%20Clean%20%20v1.png","email":"geral@thinkbi.pt","telephone":"+351965562200"}</script>
+</head><body><a class="skip-link" href="#main">Saltar para o conteúdo</a><header class="site-header"><div class="container header-inner">
+<a class="brand" href="index.html" aria-label="ThinkBI — início"><img src="Logo%20-%20Clean%20%20v1.png" width="983" height="422" alt="ThinkBI"></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+<nav id="navigation" class="nav-links" aria-label="Navegação principal"><a href="index.html#templates">A aplicação</a><a href="index.html#servicos">Setores</a><a href="index.html#ai-solutions">IA & automação</a><a href="index.html#historia">Sobre nós</a><a class="button primary small" href="diagnostico.html">Pedir demonstração</a><a class="language" href="index-en.html" lang="en" aria-label="Read in English">EN</a></nav></div></header><main id="main"><section class="page-hero"><div class="container"><div class="breadcrumb"><a href="index.html">Início</a><span>/</span><span>A aplicação ThinkBI</span></div><div class="page-hero-grid"><div><p class="eyebrow">A aplicação ThinkBI</p><h1>Uma visão de gestão.<br>Dentro da sua app.</h1><p class="lead">A ThinkBI reúne análise e apoio à decisão numa experiência própria, adaptada aos indicadores, regras e processos da empresa.</p><div class="actions"><a class="button primary" href="diagnostico.html">Pedir demonstração</a></div></div><aside class="summary-card"><h2>Da pergunta à análise</h2><ul class="plain-list"><li>Visão executiva e detalhe da operação.</li><li>Indicadores, comparações e objetivos.</li><li>Chat de IA com contexto de negócio.</li><li>Exportações para Excel e PowerPoint.</li></ul></aside></div></div></section><section class="section"><div class="container"><div class="section-heading"><div class="section-title"><h2>Análise que acompanha a operação.</h2></div></div><div class="service-grid"><article class="service-item"><h3>Compreender o desempenho</h3><p>Explore vendas, margens e evolução por período. Na vertente Retail, aprofunde a análise por loja, marca e outras dimensões.</p></article><article class="service-item"><h3>Acompanhar objetivos e stock</h3><p>Compare o realizado com os objetivos e consulte informação de stock com o contexto e as datas da origem.</p></article><article class="service-item"><h3>Partilhar com a equipa</h3><p>Leve análises e apresentações para as reuniões através de exportações para Excel e PowerPoint.</p></article></div></div></section><section class="section soft" id="abordagem"><div class="container use-cases"><div class="service-detail"><h2>Os seus dados. As suas regras.</h2><p>A implementação começa pelos sistemas existentes e pelos indicadores que fazem sentido para a empresa. Definimos as ligações, a atualização, as regras de cálculo e os acessos com a sua equipa.</p><ul class="plain-list"><li>Integrações avaliadas segundo as fontes disponíveis.</li><li>Módulos e indicadores ajustados ao setor.</li><li>Validação dos dados e das regras de negócio.</li><li>Acompanhamento na adoção da aplicação.</li></ul></div><div class="report-visual"><div class="dashboard"><div class="dash-top"><div class="dash-brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5m0 14h16M8 15v-4m5 4V7m5 8v-6"/></svg>ThinkBI <span style="font-weight:400;color:#64758c">/ Retail</span></div><span class="dash-period">1 jan – 30 jun</span></div>
+<div class="dash-body"><div class="dash-title"><strong>Visão comercial</strong><span class="demo-label">DADOS FICTÍCIOS</span></div>
+<div class="kpis"><div class="kpi"><span>Faturação</span><strong>128 450 €</strong><small>+12,8% vs. anterior</small></div><div class="kpi"><span>Margem bruta</span><strong>32,4%</strong><small>+2,1 p.p. vs. anterior</small></div><div class="kpi"><span>Clientes ativos</span><strong>186</strong><small>+18 vs. anterior</small></div></div>
+<div class="chart-head">Evolução da faturação<span>Período · Anterior</span></div><svg class="main-chart" viewBox="0 0 440 224" role="img" aria-label="Evolução ilustrativa de seis meses"><g stroke="#e9eef6" stroke-width="1"><path d="M45 42H420M45 90H420M45 140H420M45 190H420"/></g><g fill="#718198" font-size="10" font-family="sans-serif"><text x="0" y="46">30k</text><text x="0" y="94">20k</text><text x="7" y="144">10k</text><text x="20" y="194">0</text><text x="45" y="214" text-anchor="middle">Jan</text><text x="117" y="214" text-anchor="middle">Fev</text><text x="189" y="214" text-anchor="middle">Mar</text><text x="261" y="214" text-anchor="middle">Abr</text><text x="333" y="214" text-anchor="middle">Mai</text><text x="405" y="214" text-anchor="middle">Jun</text></g><path d="M45 190 L45,110.08 L117,98.98 L189,102.19 L261,80.97 L333,64.69 L405,49.4 L405 190Z" fill="#2768ec" opacity=".07"/><path d="M45,113.53 L117,104.16 L189,107.61 L261,96.27 L333,87.39 L405,69.26" stroke="#aab9cf" stroke-dasharray="4 5" stroke-width="1.8" fill="none"/><path d="M45,110.08 L117,98.98 L189,102.19 L261,80.97 L333,64.69 L405,49.4" fill="none" stroke="#2768ec" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="45" cy="110.08" r="4" fill="white" stroke="#2768ec" stroke-width="2"/><circle cx="117" cy="98.98" r="4" fill="white" stroke="#2768ec" stroke-width="2"/><circle cx="189" cy="102.19" r="4" fill="white" stroke="#2768ec" stroke-width="2"/><circle cx="261" cy="80.97" r="4" fill="white" stroke="#2768ec" stroke-width="2"/><circle cx="333" cy="64.69" r="4" fill="white" stroke="#2768ec" stroke-width="2"/><circle cx="405" cy="49.4" r="4" fill="white" stroke="#2768ec" stroke-width="2"/></svg>
+<div class="dash-bottom"><div><strong>Vendas por canal</strong><div class="segment"><div class="segment-label"><span>Venda direta</span><span>58%</span></div><div class="segment-bar"><i style="width:58%;opacity:1"></i></div></div><div class="segment"><div class="segment-label"><span>Parceiros</span><span>27%</span></div><div class="segment-bar"><i style="width:27%;opacity:0.7"></i></div></div><div class="segment"><div class="segment-label"><span>Online</span><span>15%</span></div><div class="segment-bar"><i style="width:15%;opacity:0.4"></i></div></div></div><div><strong>Em destaque</strong><div class="mini-result">Objetivo comercial<b>94%</b>do objetivo ilustrativo</div></div></div></div></div><p class="scope-note">Representação ilustrativa · Dados fictícios</p></div></div></section><section class="section soft" id="processo"><div class="container"><div class="section-heading"><div class="section-title"><p class="eyebrow">Implementação acompanhada</p><h2>Preparada para a forma<br>como a sua empresa trabalha.</h2><p>Definimos consigo as fontes, os indicadores e os processos. A solução evolui a partir das prioridades do negócio.</p></div></div><div class="steps"><div class="step"><span class="step-number">01</span><h3>Conhecer</h3><p>Percebemos a operação, os sistemas e as decisões que precisa de tomar.</p></div><div class="step"><span class="step-number">02</span><h3>Configurar</h3><p>Definimos módulos, indicadores, acessos e regras de negócio.</p></div><div class="step"><span class="step-number">03</span><h3>Validar</h3><p>Conferimos dados e processos com a equipa antes da utilização.</p></div><div class="step"><span class="step-number">04</span><h3>Acompanhar</h3><p>Apoiamos a adoção e a evolução da aplicação.</p></div></div></div></section><section class="cta" id="contacto"><div class="container cta-inner"><div><h2>Vamos conhecer<br>a sua próxima ferramenta de gestão?</h2><p>Descubra como a ThinkBI pode apoiar as decisões e os processos da sua empresa.</p></div><div class="cta-actions"><a class="button primary" href="diagnostico.html">Pedir demonstração</a><p class="micro">Uma conversa centrada no seu negócio.</p></div></div></section></main><footer class="site-footer"><div class="container">
+<div class="footer-main"><div class="footer-brand"><a class="brand" href="index.html" aria-label="ThinkBI"><img src="Logo%20-%20Clean%20%20v1.png" width="983" height="422" alt="ThinkBI" loading="lazy"></a><p>A app de inteligência para o seu negócio.</p></div><div class="footer-col"><strong>Explorar</strong><a href="index.html#templates">A aplicação</a><a href="index.html#ai-solutions">IA & automação</a><a href="index.html#historia">Sobre nós</a></div><div class="footer-col"><strong>Vertentes</strong><a href="index.html#sector-0">ThinkBI Retail</a><a href="index.html#sector-1">ThinkBI Distribution</a><a href="index.html#sector-2">ThinkBI Industry</a><a href="index.html#sector-3">ThinkBI Hotels</a></div><div class="footer-col"><strong>Vamos conversar</strong><a href="mailto:geral@thinkbi.pt">geral@thinkbi.pt</a><a href="https://wa.me/351965562200" target="_blank" rel="noopener noreferrer">WhatsApp · +351 965 562 200</a><a href="diagnostico.html">Pedir demonstração</a></div></div><div class="footer-bottom"><span>© 2026 ThinkBI® · Business Intelligence & Inteligência Artificial</span><button type="button" class="legal-trigger" data-dialog="legal-dialog">Informação legal e privacidade</button></div>
+</div></footer>
+<dialog class="legal-dialog" id="legal-dialog" aria-labelledby="legal-title">
+<div class="dialog-head"><h2 id="legal-title">Informação legal e privacidade</h2><button class="dialog-close" type="button" data-close aria-label="Fechar">×</button></div>
+<h3>Informação legal</h3>
+<p>ThinkBI® é uma marca registada utilizada no âmbito de atividade profissional independente em Portugal.</p>
+<p>Contacto: <a href="mailto:geral@thinkbi.pt">geral@thinkbi.pt</a></p>
+<h3>Privacidade</h3>
+<p>Os dados pessoais eventualmente enviados por email ou WhatsApp são utilizados exclusivamente para responder a pedidos de contacto profissional.</p>
+<p>A base legal para o tratamento é o interesse legítimo. O responsável pelo tratamento de dados é o titular do site, contactável através do endereço de email indicado.</p>
+<h3>Cookies</h3><p>Este site utiliza Google Analytics para análise estatística de visitas.</p>
+</dialog></body></html>

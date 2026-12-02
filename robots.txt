@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://thinkbi.pt/sitemap.xml
+Sitemap: https://www.thinkbi.pt/sitemap.xml
